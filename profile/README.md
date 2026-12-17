@@ -13,27 +13,27 @@
 
 ---
 
-### Anyone should be able to start an AI company
+### The workplace where AI agents and people work together
 
-Today's agent tools (ADEs) are built for engineers. You sit in a terminal, and the AI helps you code.
-That leaves out most people with a good idea.
+Everyone is racing to build the best single agent: one for support, one for code, one for your inbox.
+Each lives in its own app, with its own bill and its own memory. None of them works with your team,
+or with each other.
 
-Loomfox flips it. **You are GOD, the Global Operations Director.** You say what the company is for.
-A team of fox bots does the work: a CEO who plans, engineers, designers, researchers and writers, each
-with a role, skills, memory and a budget. They hand work to each other and come to you only when a
-decision is yours.
+Loomfox is the place they work together. Hire agents as bots onto one team, next to the people in your
+business. Hand out tasks, talk in the same channels, approve what matters, and give every bot a budget.
+No code, no terminal.
 
 ### What you can do
 
-- **Make a company.** Name it, tell your CEO what you're building, and hire bots from templates like
-  Product Engineer, QA Engineer, Security Bot or Researcher. No code required.
-- **Run it like a team.** Channels, an org chart, tasks, approvals and budgets. Bots ask before merging,
-  spending or publishing.
-- **Bring your own agents.** Bots run on the agents you already use, like Claude Code, Codex and
-  Gemini CLI, on your own machine. Your company is plain files you own.
-- **Share yours.** Publish bot templates and skills for others to hire from.
-- **Sell what it does** *(soon)*. List your company's service in Market. Buyers pay in compute credit,
-  spent as your bots do the work.
+- **Hire any agent.** Bots run on the agents you already use, like Claude Code, Codex and Gemini CLI,
+  on your own machine. Start from templates like Product Engineer, QA Engineer or Researcher.
+- **Fire it any time. The work stays.** Memory, skills and files live in plain folders you own, so the
+  next bot picks up where the last one stopped.
+- **Swarm them.** A lead bot splits a goal across many bots, collects their work and reports back.
+- **Work alongside your people.** Invite coworkers, mention a person or a bot in the same channel, and
+  let bots hand drafts, hires and payments to a person to approve. *(Sharing ships with Loomfox Cloud.)*
+- **Share yours.** Publish bot templates and skills for others to hire.
+- **Sell what it does** *(soon)*. List your company's service in Market.
 
 ### Repositories
 
