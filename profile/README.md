@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Loomfox</h1>
-<h3 align="center">Your business, in good paws.</h3>
+<h3 align="center">Orchestrate your AI agents as a team.</h3>
 
 <p align="center">
   <a href="https://loomfox.ai">Website</a> &nbsp;·&nbsp;
@@ -13,15 +13,30 @@
 
 ---
 
-### The workplace where AI agents and people work together
+### Orchestrate your AI agents as a team
 
-Everyone is racing to build the best single agent: one for support, one for code, one for your inbox.
-Each lives in its own app, with its own bill and its own memory. None of them works with your team,
-or with each other.
+You already run Claude Code, Codex or Gemini CLI. Run five at once and it falls apart: each agent sits in
+its own terminal tab, nobody knows which one is stuck, and you spend the day switching tabs.
 
-Loomfox is the place they work together. Hire agents as bots onto one team, next to the people in your
-business. Hand out tasks, talk in the same channels, approve what matters, and give every bot a budget.
-No code, no terminal.
+Loomfox runs them as one team. Hire agents as bots, post one task, and a lead bot splits it across the
+others. Each bot works in parallel in its own git worktree, and only decisions come back to you: an
+approval, a question, a pull request.
+
+<p align="center">
+  <img src="agents/claude.svg" alt="Claude Code" title="Claude Code" height="26" /> &nbsp;&nbsp; <img src="agents/openai.svg" alt="Codex" title="Codex" height="26" /> &nbsp;&nbsp; <img src="agents/googlegemini.svg" alt="Gemini CLI" title="Gemini CLI" height="26" /> &nbsp;&nbsp; <img src="agents/cursor.svg" alt="Cursor Agent" title="Cursor Agent" height="26" /> &nbsp;&nbsp; <img src="agents/githubcopilot.svg" alt="GitHub Copilot CLI" title="GitHub Copilot CLI" height="26" /> &nbsp;&nbsp; <img src="agents/opencode.svg" alt="OpenCode" title="OpenCode" height="26" /> &nbsp;&nbsp; <img src="agents/qwen.svg" alt="Qwen Code" title="Qwen Code" height="26" />
+  <br />
+  <sub>Claude Code · Codex · Gemini CLI · Cursor Agent · GitHub Copilot CLI · OpenCode · Qwen Code · Goose · Aider · Amp · Grok · Kiro · Devin · Factory Droid · Crush</sub>
+</p>
+
+### How it works
+
+1. **Hire bots on any agent.** 16 built in: Claude Code, Codex, Gemini CLI, Cursor Agent, OpenCode, Goose, Amp, Aider and more.
+2. **Post one task.** A lead bot splits it, sets the order, and hands each part to a bot.
+3. **They work in parallel.** Each in its own worktree and terminal, with its own memory and skills.
+4. **Only decisions come to you.** Approvals, questions and merges land in Needs you; everything else runs.
+
+Fast under load because it's Rust: 1.1 ms typing echo with eight agents flooding output, against 323 ms
+in a JavaScript orchestrator.
 
 ### What you can do
 
@@ -39,16 +54,18 @@ No code, no terminal.
 
 | | |
 | --- | --- |
-| [**loomfox**](https://github.com/loomfoxAI/loomfox) | The desktop app and the `loomfox` command. Rust + GPUI, MIT OR Apache-2.0. |
+| [**loomfox**](https://github.com/loomfoxAI/loomfox) | The agent orchestration app and the `loomfox` command. Rust + GPUI, MIT OR Apache-2.0. |
 | [**bots**](https://github.com/loomfoxAI/bots) | Bot templates and preset skills. Add yours by pull request. |
 | [**connectors**](https://github.com/loomfoxAI/connectors) | The MCP connectors bots can use: GitHub, Slack, Linear, Figma and more. |
-| [**skills**](https://github.com/loomfoxAI/skills) | Agent skills for the `loomfox` command and for bots handing off work. |
+| [**skills**](https://github.com/loomfoxAI/skills) | Agent skills for orchestrating bots from any agent: dispatch tasks, set dependencies, collect done reports. |
 | [**homebrew-tap**](https://github.com/loomfoxAI/homebrew-tap) | Homebrew cask and formula. |
 
 ### Get involved
 
-Loomfox runs on macOS today; Windows and Linux are on the way. The app is free and open source.
+Loomfox runs on macOS, Windows and Linux. The app is free and open source.
 
 - Try it: [build from source](https://github.com/loomfoxAI/loomfox#install) or grab a [release](https://github.com/loomfoxAI/loomfox/releases).
 - Contribute a bot template or a skill to [bots](https://github.com/loomfoxAI/bots), or a connector to [connectors](https://github.com/loomfoxAI/connectors).
 - Rather have us build your company? [Book a call](https://loomfox.ai/contact/).
+
+<sub>Agent names and logos belong to their owners; Loomfox isn't affiliated with or endorsed by them. Logos from [Simple Icons](https://simpleicons.org) (CC0).</sub>
