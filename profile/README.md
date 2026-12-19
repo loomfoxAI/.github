@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="loom.png" alt="A fox weaving a little office building on a loom" width="440" />
+  <img src="icon.png" alt="Loomfox app icon" width="160" />
 </p>
 
 <h1 align="center">Loomfox</h1>
-<h3 align="center">Your idea, in good paws.</h3>
+<h3 align="center">Your business, in good paws.</h3>
 
 <p align="center">
   <a href="https://loomfox.ai">Website</a> &nbsp;·&nbsp;
