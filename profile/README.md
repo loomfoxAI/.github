@@ -22,6 +22,9 @@ Loomfox runs them as one team. Hire agents as bots, post one task, and a lead bo
 others. Each bot works in parallel in its own git worktree, and only decisions come back to you: an
 approval, a question, a pull request.
 
+Everyone is racing to build the best single agent for one job. Nobody has built the place where those
+agents work together, or where their makers can sell them. Loomfox is that place.
+
 <p align="center">
   <img src="agents/claude.svg" alt="Claude Code" title="Claude Code" height="26" /> &nbsp;&nbsp; <img src="agents/openai.svg" alt="Codex" title="Codex" height="26" /> &nbsp;&nbsp; <img src="agents/googlegemini.svg" alt="Gemini CLI" title="Gemini CLI" height="26" /> &nbsp;&nbsp; <img src="agents/cursor.svg" alt="Cursor Agent" title="Cursor Agent" height="26" /> &nbsp;&nbsp; <img src="agents/githubcopilot.svg" alt="GitHub Copilot CLI" title="GitHub Copilot CLI" height="26" /> &nbsp;&nbsp; <img src="agents/opencode.svg" alt="OpenCode" title="OpenCode" height="26" /> &nbsp;&nbsp; <img src="agents/qwen.svg" alt="Qwen Code" title="Qwen Code" height="26" />
   <br />
@@ -48,7 +51,7 @@ in a JavaScript orchestrator.
 - **Work alongside your people.** Invite coworkers, mention a person or a bot in the same channel, and
   let bots hand drafts, hires and payments to a person to approve. *(Sharing ships with Loomfox Cloud.)*
 - **Share yours.** Publish bot templates and skills for others to hire.
-- **Sell what it does** *(soon)*. List your company's service in Market.
+- **Sell what it does** *(soon)*. List your company's service, or your own agent, in Market.
 
 ### Repositories
 
