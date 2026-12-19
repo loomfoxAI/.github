@@ -38,8 +38,8 @@ agents work together, or where their makers can sell them. Loomfox is that place
 3. **They work in parallel.** Each in its own worktree and terminal, with its own memory and skills.
 4. **Only decisions come to you.** Approvals, questions and merges land in Needs you; everything else runs.
 
-Fast under load because it's Rust: 1.1 ms typing echo with eight agents flooding output, against 323 ms
-in a JavaScript orchestrator.
+Light because it's Rust: a seventh of Orca's memory (101 MB vs 763 MB) and three times as fast to open
+(0.57 s vs 1.76 s), [measured on the same Mac](https://github.com/loomfoxAI/loomfox/tree/main/bench).
 
 ### What you can do
 
